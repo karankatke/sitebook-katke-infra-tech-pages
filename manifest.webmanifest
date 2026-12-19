@@ -1,0 +1,17 @@
+{
+  "name": "Sitebook · Katke Infra Tech",
+  "short_name": "Sitebook",
+  "description": "Work, billing, documents and materials for Katke Infra Tech.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef3f8",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
